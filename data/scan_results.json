@@ -1,0 +1,74 @@
+[
+    {
+        "host": "45.33.32.156",
+        "protocol": "tcp",
+        "port": 22,
+        "state": "open",
+        "service": "ssh",
+        "version": "OpenSSH"
+    },
+    {
+        "host": "45.33.32.156",
+        "protocol": "tcp",
+        "port": 25,
+        "state": "filtered",
+        "service": "smtp",
+        "version": ""
+    },
+    {
+        "host": "45.33.32.156",
+        "protocol": "tcp",
+        "port": 80,
+        "state": "open",
+        "service": "http",
+        "version": "Apache httpd"
+    },
+    {
+        "host": "45.33.32.156",
+        "protocol": "tcp",
+        "port": 135,
+        "state": "filtered",
+        "service": "msrpc",
+        "version": ""
+    },
+    {
+        "host": "45.33.32.156",
+        "protocol": "tcp",
+        "port": 139,
+        "state": "filtered",
+        "service": "netbios-ssn",
+        "version": ""
+    },
+    {
+        "host": "45.33.32.156",
+        "protocol": "tcp",
+        "port": 548,
+        "state": "filtered",
+        "service": "afp",
+        "version": ""
+    },
+    {
+        "host": "45.33.32.156",
+        "protocol": "tcp",
+        "port": 2869,
+        "state": "filtered",
+        "service": "icslap",
+        "version": ""
+    },
+    {
+        "host": "45.33.32.156",
+        "protocol": "tcp",
+        "port": 9929,
+        "state": "open",
+        "service": "nping-echo",
+        "version": "Nping echo"
+    },
+    {
+        "host": "45.33.32.156",
+        "protocol": "tcp",
+        "port": 31337,
+        "state": "open",
+        "service": "tcpwrapped",
+        "version": ""
+    }
+]
