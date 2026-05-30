@@ -1,0 +1,10 @@
+Port,Service,State,Severity,Risk Score,Recommendation,CVEs,Description
+22,ssh,open,MEDIUM,15,Use SSH keys and strong passwords.,CVE-2018-15473,SSH user enumeration vulnerability.
+25,smtp,filtered,MEDIUM,10,Secure SMTP configuration.,CVE-2020-28017,Mail server security risks.
+80,http,open,LOW,5,Consider enforcing HTTPS.,CVE-2021-41773,Potential web server vulnerabilities.
+135,msrpc,filtered,INFO,1,No specific recommendation available.,,No known vulnerability mapping.
+139,netbios-ssn,filtered,INFO,1,No specific recommendation available.,,No known vulnerability mapping.
+548,afp,filtered,INFO,1,No specific recommendation available.,,No known vulnerability mapping.
+2869,icslap,filtered,INFO,1,No specific recommendation available.,,No known vulnerability mapping.
+9929,nping-echo,open,INFO,1,No specific recommendation available.,,No known vulnerability mapping.
+31337,tcpwrapped,open,INFO,1,No specific recommendation available.,,No known vulnerability mapping.

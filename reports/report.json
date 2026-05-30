@@ -1,0 +1,102 @@
+{
+    "overall_severity": "MEDIUM",
+    "total_risk_score": 36,
+    "findings": [
+        {
+            "port": 22,
+            "service": "ssh",
+            "state": "open",
+            "severity": "MEDIUM",
+            "risk_score": 15,
+            "recommendation": "Use SSH keys and strong passwords.",
+            "cves": [
+                "CVE-2018-15473"
+            ],
+            "description": "SSH user enumeration vulnerability."
+        },
+        {
+            "port": 25,
+            "service": "smtp",
+            "state": "filtered",
+            "severity": "MEDIUM",
+            "risk_score": 10,
+            "recommendation": "Secure SMTP configuration.",
+            "cves": [
+                "CVE-2020-28017"
+            ],
+            "description": "Mail server security risks."
+        },
+        {
+            "port": 80,
+            "service": "http",
+            "state": "open",
+            "severity": "LOW",
+            "risk_score": 5,
+            "recommendation": "Consider enforcing HTTPS.",
+            "cves": [
+                "CVE-2021-41773"
+            ],
+            "description": "Potential web server vulnerabilities."
+        },
+        {
+            "port": 135,
+            "service": "msrpc",
+            "state": "filtered",
+            "severity": "INFO",
+            "risk_score": 1,
+            "recommendation": "No specific recommendation available.",
+            "cves": [],
+            "description": "No known vulnerability mapping."
+        },
+        {
+            "port": 139,
+            "service": "netbios-ssn",
+            "state": "filtered",
+            "severity": "INFO",
+            "risk_score": 1,
+            "recommendation": "No specific recommendation available.",
+            "cves": [],
+            "description": "No known vulnerability mapping."
+        },
+        {
+            "port": 548,
+            "service": "afp",
+            "state": "filtered",
+            "severity": "INFO",
+            "risk_score": 1,
+            "recommendation": "No specific recommendation available.",
+            "cves": [],
+            "description": "No known vulnerability mapping."
+        },
+        {
+            "port": 2869,
+            "service": "icslap",
+            "state": "filtered",
+            "severity": "INFO",
+            "risk_score": 1,
+            "recommendation": "No specific recommendation available.",
+            "cves": [],
+            "description": "No known vulnerability mapping."
+        },
+        {
+            "port": 9929,
+            "service": "nping-echo",
+            "state": "open",
+            "severity": "INFO",
+            "risk_score": 1,
+            "recommendation": "No specific recommendation available.",
+            "cves": [],
+            "description": "No known vulnerability mapping."
+        },
+        {
+            "port": 31337,
+            "service": "tcpwrapped",
+            "state": "open",
+            "severity": "INFO",
+            "risk_score": 1,
+            "recommendation": "No specific recommendation available.",
+            "cves": [],
+            "description": "No known vulnerability mapping."
+        }
+    ]
+}
